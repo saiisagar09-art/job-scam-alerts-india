@@ -1,0 +1,25 @@
+name: Suggest a company's fraud warning page
+description: A page on a company's own website about fake job offers.
+title: "Fraud warning: "
+labels: ["fraud-warning"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the warning on the company's own website
+      placeholder: https://company.com/careers/fraud-alert
+    validations:
+      required: true
+  - type: textarea
+    id: says
+    attributes:
+      label: What does the page say, in a few words?
+      placeholder: "No fee at any stage; offer letters only come from @company.com"
+    validations:
+      required: true

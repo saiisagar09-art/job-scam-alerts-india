@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Lost money? Call 1930 and report at cybercrime.gov.in now"
+    url: https://cybercrime.gov.in/
+    about: Don't wait for a reply here. The National Cybercrime Helpline (1930) can try to freeze the money.
+  - name: Report a scam call, SMS or WhatsApp message (Chakshu)
+    url: https://sancharsaathi.gov.in/sfc/
+    about: Report the number to the Department of Telecommunications so it can be disconnected.

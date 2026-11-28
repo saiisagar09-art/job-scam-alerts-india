@@ -1,0 +1,38 @@
+name: Describe a scam pattern
+description: Tell us about a kind of job scam so we can warn others.
+title: "Scam pattern: "
+labels: ["scam-pattern"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Lost money? Call 1930 and report at [cybercrime.gov.in](https://cybercrime.gov.in/) first.** This form is only for warning others.
+
+        ⚠️ **Don't include phone numbers, names, photos, UPI IDs or account numbers** of anyone, including the scammer. They often use stolen identities. Report those to [Chakshu](https://sancharsaathi.gov.in/sfc/) instead.
+  - type: dropdown
+    id: channel
+    attributes:
+      label: Where did the offer come from?
+      multiple: true
+      options: [WhatsApp, Telegram, Instagram, Facebook, Email, SMS, Phone call, Job website, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How did the scam work, step by step?
+      description: Describe the trick in general terms, without personal details.
+      placeholder: "They offered ₹500 per task for rating hotels, paid the first two tasks, then asked me to deposit ₹2,000 for a 'premium task'…"
+    validations:
+      required: true
+  - type: textarea
+    id: redflag
+    attributes:
+      label: What was the moment you (or others) should have stopped?
+    validations:
+      required: true
+  - type: input
+    id: impersonated
+    attributes:
+      label: Did they pretend to be a real company? Which one?
+      description: Optional. We'll check whether that company has an official fraud warning.
