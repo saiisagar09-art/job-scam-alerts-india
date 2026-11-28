@@ -79,6 +79,7 @@ Scammers often use the names of big companies. Many of those companies publish a
 | Amazon | No fee at any stage; offer documents only come from Amazon's official joining portal | [Read warning](https://www.amazon.jobs/content/en/how-we-hire/fraud-alert-india) |
 | Capgemini | Never charges or accepts fees from job seekers | [Read warning](https://www.capgemini.com/fraud-alert/) |
 | Cognizant | No fee at any stage; no agency is authorised to collect fees | [Read warning](https://careers.cognizant.com/india-en/notices/) |
+| Deloitte | No registration fee; no person or agency is authorised to collect money from job seekers; only an authorised official can confirm an offer | [Read warning](https://www.deloitte.com/in/en/careers/explore-your-fit/students/advisory-for-career-aspirants.html) |
 | HCLTech | No fee at any point; scammers can fake @hcl.com and @hcltech.com sender addresses | [Read warning](https://www.hcltech.com/en-us/careers/genuine-job-offers) |
 | Infosys | Never collects money or a security deposit; doesn't interview over instant-messaging apps | [Read warning](https://www.infosys.com/careers/apply/recruitment-fraud-alert.html) |
 | TCS | Official recruitment fraud alert for India | [Read warning](https://www.tcs.com/careers/india/recruitment-fraud-alert) |
