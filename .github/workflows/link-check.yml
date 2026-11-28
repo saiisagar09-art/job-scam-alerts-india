@@ -20,7 +20,8 @@ jobs:
         uses: lycheeverse/lychee-action@v2
         with:
           # Some careers sites block automated visitors (403/429); those are not dead links.
-          args: --no-progress --accept 200,206,403,429 --max-retries 2 README.md
+          # cybercrime.gov.in times out from GitHub's overseas servers but works from India.
+          args: --no-progress --accept 200,206,403,429 --max-retries 2 --exclude '^https://cybercrime\.gov\.in' README.md
           output: ./lychee-report.md
           fail: false
 
